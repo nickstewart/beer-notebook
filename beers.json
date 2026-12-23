@@ -1,0 +1,356 @@
+[
+  {
+    "id": "big-drop--pine-trail",
+    "brewery": "Big Drop",
+    "beer": "Pine Trail",
+    "style": "Pale Ale"
+  },
+  {
+    "id": "big-drop--paradiso",
+    "brewery": "Big Drop",
+    "beer": "Paradiso",
+    "style": "Citra IPA"
+  },
+  {
+    "id": "big-drop--milk-stout",
+    "brewery": "Big Drop",
+    "beer": "Galactic Milk Stout",
+    "style": "Stout"
+  },
+  {
+    "id": "big-drop--lager",
+    "brewery": "Big Drop",
+    "beer": "Reef Point",
+    "style": "Lager"
+  },
+  {
+    "id": "big-drop--cloudburst",
+    "brewery": "Big Drop",
+    "beer": "Cloudburst",
+    "style": "Flavoured Lager"
+  },
+  {
+    "id": "big-drop--poolside",
+    "brewery": "Big Drop",
+    "beer": "Poolside",
+    "style": "DDH IPA"
+  },
+  {
+    "id": "nirvana--bavarian-helles-lager",
+    "brewery": "Nirvana",
+    "beer": "Bavarian Helles Lager",
+    "style": "Lager"
+  },
+  {
+    "id": "nirvana--pils",
+    "brewery": "Nirvana",
+    "beer": "Pils",
+    "style": "Pilsner"
+  },
+  {
+    "id": "nirvana--hoppy-pale-ale",
+    "brewery": "Nirvana",
+    "beer": "Hoppy Pale Ale",
+    "style": "Pale Ale"
+  },
+  {
+    "id": "nirvana--organic-pale-ale",
+    "brewery": "Nirvana",
+    "beer": "Organic Pale Ale",
+    "style": "Pale Ale"
+  },
+  {
+    "id": "nirvana--classic-ipa",
+    "brewery": "Nirvana",
+    "beer": "Classic IPA",
+    "style": "IPA"
+  },
+  {
+    "id": "nirvana--milk-stout",
+    "brewery": "Nirvana",
+    "beer": "Milk Stout",
+    "style": "Stout"
+  },
+  {
+    "id": "nirvana--nitro-stout",
+    "brewery": "Nirvana",
+    "beer": "Nitro Stout",
+    "style": "Stout"
+  },
+  {
+    "id": "nirvana--mocha-porter",
+    "brewery": "Nirvana",
+    "beer": "Mocha Porter",
+    "style": "Porter"
+  },
+  {
+    "id": "nirvana--hazy-grapefruit-lager",
+    "brewery": "Nirvana",
+    "beer": "Hazy Grapefruit Lager",
+    "style": "Flavoured Lager"
+  },
+  {
+    "id": "nirvana--cloudy-lemon-lager",
+    "brewery": "Nirvana",
+    "beer": "Cloudy Lemon Lager",
+    "style": "Flavoured Lager"
+  },
+  {
+    "id": "nirvana--bavarian-hefeweizen",
+    "brewery": "Nirvana",
+    "beer": "Bavarian Hefeweizen",
+    "style": "Wheat Beer"
+  },
+  {
+    "id": "infinite-session--pale-ale",
+    "brewery": "Infinite Session",
+    "beer": "Pale Ale",
+    "style": "Pale Ale"
+  },
+  {
+    "id": "infinite-session--ipa",
+    "brewery": "Infinite Session",
+    "beer": "IPA",
+    "style": "IPA"
+  },
+  {
+    "id": "infinite-session--lager",
+    "brewery": "Infinite Session",
+    "beer": "Lager",
+    "style": "Helles Lager"
+  },
+  {
+    "id": "infinite-session--hazy",
+    "brewery": "Infinite Session",
+    "beer": "Hazy",
+    "style": "Hazy IPA"
+  },
+  {
+    "id": "lucky-saint--unfiltered-lager",
+    "brewery": "Lucky Saint",
+    "beer": "Unfiltered Lager",
+    "style": "Lager"
+  },
+  {
+    "id": "lucky-saint--hazy-ipa",
+    "brewery": "Lucky Saint",
+    "beer": "Hazy IPA",
+    "style": "Hazy IPA"
+  },
+  {
+    "id": "lucky-saint--lemon-lager",
+    "brewery": "Lucky Saint",
+    "beer": "Lemon Lager",
+    "style": "Flavoured Lager"
+  },
+  {
+    "id": "lucky-saint--lime-and-sea-salt-lager",
+    "brewery": "Lucky Saint",
+    "beer": "Lime & Sea Salt Lager",
+    "style": "Flavoured Lager"
+  },
+  {
+    "id": "lucky-saint--weissbier",
+    "brewery": "Lucky Saint",
+    "beer": "Weissbier",
+    "style": "Wheat Beer"
+  },
+  {
+    "id": "drop-bear--tropical-ipa",
+    "brewery": "Drop Bear",
+    "beer": "Tropical IPA",
+    "style": "IPA"
+  },
+  {
+    "id": "drop-bear--yuzu-pale-ale",
+    "brewery": "Drop Bear",
+    "beer": "Yuzu Pale Ale",
+    "style": "Pale Ale"
+  },
+  {
+    "id": "drop-bear--bonfire-stout",
+    "brewery": "Drop Bear",
+    "beer": "Bonfire Stout",
+    "style": "Stout"
+  },
+  {
+    "id": "drop-bear--new-world-lager",
+    "brewery": "Drop Bear",
+    "beer": "New World Lager",
+    "style": "Lager"
+  },
+  {
+    "id": "drop-bear--peach-cut-lager",
+    "brewery": "Drop Bear",
+    "beer": "Peach Cut Lager",
+    "style": "Flavoured Lager"
+  },
+  {
+    "id": "bero--edge-hill",
+    "brewery": "Bero",
+    "beer": "Edge Hill",
+    "style": "Hazy IPA"
+  },
+  {
+    "id": "bero--kingston-golden-pils",
+    "brewery": "Bero",
+    "beer": "Kingston Golden Pils",
+    "style": "Pilsner"
+  },
+  {
+    "id": "bero--noon",
+    "brewery": "Bero",
+    "beer": "Noon",
+    "style": "Wheat Beer"
+  },
+  {
+    "id": "bero--double-tasty",
+    "brewery": "Bero",
+    "beer": "Double Tasty",
+    "style": "IPA"
+  },
+  {
+    "id": "brulo--lust-for-life",
+    "brewery": "Brulo",
+    "beer": "Lust For Life",
+    "style": "DDH IPA"
+  },
+  {
+    "id": "brulo--7-hop-7-grain",
+    "brewery": "Brulo",
+    "beer": "7 Hop 7 Grain",
+    "style": "DDH IPA"
+  },
+  {
+    "id": "brulo--sabro-galaxy",
+    "brewery": "Brulo",
+    "beer": "Sabro Galaxy",
+    "style": "DDH IPA"
+  },
+  {
+    "id": "brulo--cascadian-tides",
+    "brewery": "Brulo",
+    "beer": "Cascadian Tides",
+    "style": "Stout"
+  },
+  {
+    "id": "brulo--5-fruit-gose",
+    "brewery": "Brulo",
+    "beer": "5 Fruit Gose",
+    "style": "Gose"
+  },
+  {
+    "id": "brulo--highway-to-helles",
+    "brewery": "Brulo",
+    "beer": "Highway to Helles",
+    "style": "Lager"
+  },
+  {
+    "id": "brulo--big-dreams",
+    "brewery": "Brulo",
+    "beer": "Big Dreams",
+    "style": "West Coast IPA"
+  },
+  {
+    "id": "brulo--all-good",
+    "brewery": "Brulo",
+    "beer": "All Good",
+    "style": "IPA"
+  },
+  {
+    "id": "brulo--king-for-a-day",
+    "brewery": "Brulo",
+    "beer": "King for a Day",
+    "style": "NEIPA"
+  },
+  {
+    "id": "mash-gang--chug",
+    "brewery": "Mash Gang",
+    "beer": "Chug",
+    "style": "Hazy IPA"
+  },
+  {
+    "id": "mash-gang--glug",
+    "brewery": "Mash Gang",
+    "beer": "Glug",
+    "style": "Lager"
+  },
+  {
+    "id": "mash-gang--journey-juice",
+    "brewery": "Mash Gang",
+    "beer": "Journey Juice",
+    "style": "IPA"
+  },
+  {
+    "id": "mash-gang--lesser-evil",
+    "brewery": "Mash Gang",
+    "beer": "Lesser Evil",
+    "style": "Stout"
+  },
+  {
+    "id": "mash-gang--hawg-pale-ale",
+    "brewery": "Mash Gang",
+    "beer": "HAWG Pale Ale",
+    "style": "Pale Ale"
+  },
+  {
+    "id": "mash-gang--hawg-ipa",
+    "brewery": "Mash Gang",
+    "beer": "HAWG IPA",
+    "style": "IPA"
+  },
+  {
+    "id": "mash-gang--cult",
+    "brewery": "Mash Gang",
+    "beer": "Cult",
+    "style": "Hazy Pale Ale"
+  },
+  {
+    "id": "mash-gang--serpiente",
+    "brewery": "Mash Gang",
+    "beer": "Serpiente",
+    "style": "Tepache Pale Ale"
+  },
+  {
+    "id": "mash-gang--siege-perilous",
+    "brewery": "Mash Gang",
+    "beer": "Siege Perilous",
+    "style": "Lager"
+  },
+  {
+    "id": "mash-gang--stoop",
+    "brewery": "Mash Gang",
+    "beer": "Stoop",
+    "style": "American Pilsner"
+  },
+  {
+    "id": "mash-gang--cheap-lager",
+    "brewery": "Mash Gang",
+    "beer": "Cheap Lager",
+    "style": "Lager"
+  },
+  {
+    "id": "mash-gang--chug-xpa",
+    "brewery": "Mash Gang",
+    "beer": "Chug XPA",
+    "style": "XPA"
+  },
+  {
+    "id": "collider--lager",
+    "brewery": "Collider",
+    "beer": "Lager",
+    "style": "Lager"
+  },
+  {
+    "id": "collider--session-ipa",
+    "brewery": "Collider",
+    "beer": "Session IPA",
+    "style": "Session IPA"
+  },
+  {
+    "id": "collider--peach-lager",
+    "brewery": "Collider",
+    "beer": "Peach Lager",
+    "style": "Flavoured Lager"
+  }
+]

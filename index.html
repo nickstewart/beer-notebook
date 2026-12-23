@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Beer Notebook</title>
+  <meta name="description" content="Alcohol-free beers, tasted and scored with friends.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#f7f4ee" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#14181f" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Beer Notebook">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="modulepreload" href="/store.js">
+  <link rel="modulepreload" href="/logic.js">
+  <link rel="modulepreload" href="/config.js">
+  <link rel="modulepreload" href="https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js">
+  <link rel="modulepreload" href="https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js">
+  <link rel="modulepreload" href="https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js">
+</head>
+<body class="gated">
+  <header class="topbar no-back">
+    <button type="button" class="icon-btn is-hidden" id="backBtn" aria-label="Back">
+      <span aria-hidden="true">‹</span> Back
+    </button>
+    <h1 id="title">Beer Notebook</h1>
+    <span class="topbar-spacer"></span>
+  </header>
+  <p class="offline-bar" id="offlineBar" role="status" hidden>Offline. Your scores are saved here and will sync later.</p>
+
+  <main id="app" tabindex="-1"><p class="empty">Loading…</p></main>
+
+  <nav class="tabbar" id="tabbar" aria-label="Main">
+    <a href="#/" data-tab="list">Beers</a>
+    <a href="#/rankings" data-tab="rankings">Rankings</a>
+    <a href="#/add" data-tab="add">Add beer</a>
+    <a href="#/more" data-tab="more">More</a>
+  </nav>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

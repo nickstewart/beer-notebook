@@ -1,0 +1,83 @@
+rules_version = '2';
+
+// Beer Notebook security rules.
+// Paste into Firebase console → Firestore Database → Rules → Publish.
+//
+//   members/{email}  the invite list. Only an admin can add or remove people.
+//   scores/{uid}     one document per person, holding all of their scores.
+//   beers/{beerId}   beers added in the app (the starting list is beers.json).
+//
+// The first admin is created by hand in the Firebase console, so there is no
+// way to become an admin from inside the app.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // email_verified matters: without it, someone could register a password
+    // account in a friend's name. Email links and Google both verify it.
+    function verified() {
+      return request.auth != null
+        && request.auth.token.email is string
+        && request.auth.token.email_verified == true;
+    }
+    function myEmail() {
+      return request.auth.token.email.lower();
+    }
+    function myMemberDoc() {
+      return /databases/$(database)/documents/members/$(myEmail());
+    }
+    function isMember() {
+      return verified() && exists(myMemberDoc());
+    }
+    function isAdmin() {
+      return isMember() && get(myMemberDoc()).data.get('admin', false) == true;
+    }
+    function text(value, min, max) {
+      return value is string && value.size() >= min && value.size() <= max;
+    }
+
+    match /members/{email} {
+      // Anyone signed in may look up their own invite, and nobody else's.
+      allow get: if verified() && (email == myEmail() || isAdmin());
+      allow list: if isAdmin();
+      allow create: if isAdmin()
+        && email == email.lower()
+        && email.matches('[^@ ]+@[^@ ]+')
+        && request.resource.data.keys().hasOnly(['name', 'admin', 'addedAt'])
+        && text(request.resource.data.name, 1, 40)
+        && request.resource.data.admin == false;
+      // On first sign-in a member links their own account to their invite.
+      allow update: if isMember()
+        && email == myEmail()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['uid'])
+        && request.resource.data.uid == request.auth.uid;
+      allow delete: if isAdmin() && email != myEmail();
+    }
+
+    match /scores/{uid} {
+      allow read: if isMember();
+      allow create, update: if isMember()
+        && uid == request.auth.uid
+        && request.resource.data.keys().hasOnly(['name', 'beers', 'updatedAt'])
+        && text(request.resource.data.name, 1, 40)
+        && request.resource.data.get('beers', {}) is map
+        && request.resource.data.get('beers', {}).size() <= 2000;
+      allow delete: if isAdmin();
+    }
+
+    match /beers/{beerId} {
+      allow read: if isMember();
+      allow create: if isMember()
+        && beerId.size() <= 200
+        && request.resource.data.keys().hasOnly(['brewery', 'beer', 'style', 'addedBy', 'addedAt'])
+        && text(request.resource.data.brewery, 1, 80)
+        && text(request.resource.data.beer, 1, 80)
+        && text(request.resource.data.style, 0, 80)
+        && request.resource.data.addedBy == request.auth.uid
+        && request.resource.data.addedAt is int;
+      allow delete: if isMember()
+        && (resource.data.addedBy == request.auth.uid || isAdmin());
+    }
+
+    // Everything else is refused.
+  }
+}
